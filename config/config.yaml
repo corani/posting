@@ -1,0 +1,4 @@
+theme: nautilus
+animation: full
+ssl: 
+  verify: false

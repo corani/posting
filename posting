@@ -1,0 +1,7 @@
+#!/bin/bash 
+docker run --rm -it                                             \
+    -v "$(pwd):/app"                                            \
+    -v "$(pwd)/config:/root/.config/posting"                    \
+    -v "$(pwd)/collection:/root/.local/share/posting/default"   \
+    -w /app                                                     \
+    posting:latest "$@"

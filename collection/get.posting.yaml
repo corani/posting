@@ -1,0 +1,4 @@
+name: Get user
+description: Get a user from the system. 
+method: GET 
+url: https://jsonplaceholder.typicode.com/users/$USER_ID
